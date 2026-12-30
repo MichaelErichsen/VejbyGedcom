@@ -188,6 +188,11 @@ public class ArchiveSearcher extends Shell {
 
 		final TabItem tbtmPotentialSpouses = new TabItem(tabFolder, SWT.NONE);
 		tbtmPotentialSpouses.setText("&Mulige ægtefæller");
+		tbtmPotentialSpouses.setToolTipText(
+				"Listen viser registrerede ægtefæller og personer med samme familie-ID i folketællinger.\n"
+						+ "I samme husstand søges også efter en person med en anden fonetisk navnekode\n"
+						+ "og en civilstand, der begynder med G eller V.\n"
+						+ "Mulige ID'er matcher forslagets fonetiske navnekode og fødselsår (±5 år).");
 		potentialSpousesView = new PotentialSpouseView(tabFolder, SWT.NONE);
 		potentialSpousesView.setProperties(props);
 		tbtmPotentialSpouses.setControl(potentialSpousesView);
