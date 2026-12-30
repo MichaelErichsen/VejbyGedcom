@@ -27,6 +27,24 @@ import org.gedcom4j.exception.GedcomParserException;
  * Compare parents
  *
  * If a match is found, list both individuals with their numbers
+ * 
+ * line er "PAGE"
+ * 
+ * blad indtil næste "1" i kolonne 1
+ * 
+ * Hvis PAGE og den næste er CONC klistres den på og gemmes i en ny Stringliste
+ * 
+ * Hvis CONT startes en ny og CONC klistres på
+ * 
+ * dernæst listes disse strenge
+ * 
+ * For de to første ckeckes fader/moder strenge, og felterne i individual sættes
+ * 
+ * Derefter læses gennem individlisten
+ * 
+ * for hvert individ checkes sted, fader og moder mod alle andre
+ * 
+ * Matches skrives ud
  *
  * @author Michael Erichsen, 2026
  */
